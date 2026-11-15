@@ -139,6 +139,13 @@ import tashThree from "../assets/news26/tashkent/three.webp"
 import tashFour from "../assets/news26/tashkent/four.webp"
 import tashFife from "../assets/news26/tashkent/fife.webp"
 
+// Dubai 2026
+import dubaiOne from "../assets/news26/dubai/one.webp"
+import dubaiTwo from "../assets/news26/dubai/two.webp"
+import dubaiThree from "../assets/news26/dubai/three.webp"
+import dubaiFour from "../assets/news26/dubai/four.webp"
+import dubaiMain from "../assets/news26/dubai/main.webp"
+
 export const CATALOG = [
   {
     id: 1,
@@ -617,13 +624,21 @@ export const newsData = [
   {
     id: 6,
     category: "Новости",
-    world: ["Автомеханика Ташкент", "Автомеханика Франкфурт", "Automechanika Astana"],
+    world: ["Автомеханика Дубай", "Автомеханика Ташкент", "Автомеханика Франкфурт", "Automechanika Astana"],
     title: "Automechanika 2026",
     description: ["GPG продолжает свой глобальный путь, принимая участие в ведущих международных автомобильных выставках 2026 года. Эти мероприятия предоставляют платформу для демонстрации наших высококачественных смазочных материалов, налаживания связей с профессионалами индустрии и изучения новых бизнес-возможностей по всему миру.", "Благодаря активному участию в глобальных выставках, GPG укрепляет свое присутствие на рынке послепродажного обслуживания автомобилей и подтверждает свою приверженность инновациям, качеству и надежной работе.", "Эти выставки отражают стремление GPG к созданию прочных партнерских отношений и предоставлению надежных решений в области смазочных материалов для мировых рынков."],
     date: "2026",
     img: news3,
-    image: [tashOne, frankOne, main26],
+    image: [dubaiMain, tashOne, frankOne, main26],
     locationData: [
+      {
+        id: 'dubai',
+        title: 'Автомеханика Дубай',
+        location: 'Выставочный центр Дубая (DEC), Expo City Dubai, ОАЭ.',
+        description: 'На выставке Автомеханика Дубай 2026 команда GPG приветствовала посетителей, партнёров и специалистов автомобильной отрасли на нашем стенде, где мы представили линейку автомобильных смазочных материалов и технических жидкостей, включая моторные масла, трансмиссионные жидкости, антифриз, тормозные жидкости и гидравлические масла. Выставка дала нам возможность ответить на вопросы о нашей продукции, обменяться опытом с дистрибьюторами и специалистами автосервисов, а также обсудить возможности дистрибуции на новых рынках. Мы искренне благодарим всех, кто посетил наш стенд и уделил время встрече с командой GPG. Мы рады продолжить диалог, начатый в Дубае, и выстраивать новые партнёрства.',
+        images: [dubaiOne, dubaiTwo, dubaiThree, dubaiFour],
+        position: 'left'
+      },
       {
         id: 'tashkent',
         title: 'Автомеханика Ташкент',
@@ -940,13 +955,21 @@ export const newsDataEn = [
   {
     id: 6,
     category: "News",
-    world: ["Automechanika Tashkent", "Automechanika Frankfurt", "Automechanika Astana"],
+    world: ["Automechanika Dubai", "Automechanika Tashkent", "Automechanika Frankfurt", "Automechanika Astana"],
     title: "Automechanika 2026",
     description: ["GPG continues its global journey by participating in leading international automotive exhibitions in 2026. These events provide a platform to showcase our high-quality lubricants, connect with industry professionals, and explore new business opportunities worldwide.", "Through active participation in global exhibitions, GPG strengthens its presence in the automotive aftermarket and reinforces its commitment to innovation, quality, and reliable performance.", "These exhibitions reflect GPG’s vision of building strong partnerships and delivering trusted lubrication solutions to global markets."],
     date: "2026",
     img: news3,
-    image: [tashOne, frankOne, main26],
+    image: [dubaiMain, tashOne, frankOne, main26],
     locationData: [
+      {
+        id: 'dubai',
+        title: 'Automechanika Dubai',
+        location: 'Dubai Exhibition Centre (DEC), Expo City Dubai, UAE.',
+        description: 'At Automechanika Dubai 2026, the GPG team welcomed visitors, partners and automotive industry professionals to our stand, where we showcased our range of automotive lubricants and technical fluids, including engine oils, transmission fluids, antifreeze, brake fluids and hydraulic oils. The exhibition gave us an opportunity to answer questions about our products, exchange insights with distributors and workshop professionals, and discuss distribution opportunities in new markets. We sincerely thank everyone who visited our stand and took the time to meet the GPG team. We look forward to continuing the conversations we started in Dubai and building new partnerships.',
+        images: [dubaiOne, dubaiTwo, dubaiThree, dubaiFour],
+        position: 'right'
+      },
       {
         id: 'tashkent',
         title: 'Automechanika Tashkent',
