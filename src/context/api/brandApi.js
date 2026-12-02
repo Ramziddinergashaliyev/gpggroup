@@ -9,6 +9,7 @@ export const brandApi = api.injectEndpoints({
       }),
       providesTags: ["Brands"],
     }),
+
     createBrands: build.mutation({
       query: (body) => ({
         url: "/brands",

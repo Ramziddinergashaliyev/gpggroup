@@ -146,6 +146,13 @@ import dubaiThree from "../assets/news26/dubai/three.webp"
 import dubaiFour from "../assets/news26/dubai/four.webp"
 import dubaiMain from "../assets/news26/dubai/main.webp"
 
+// uzb 2026
+import uzbOne from "../assets/uzb/one.webp"
+import uzbTwo from "../assets/uzb/two.webp"
+import uzbThree from "../assets/uzb/three.webp"
+import uzbFour from "../assets/uzb/four.webp"
+import uzbFife from "../assets/uzb/fife.webp"
+
 export const CATALOG = [
   {
     id: 1,
@@ -622,6 +629,44 @@ export const DATA_EN = [
 
 export const newsData = [
   {
+    id: 11,
+    category: "Новости",
+    world: [""],
+    title: "GPG Group принимает участие в международном бизнес-форуме «Новый Узбекистан: перекрёсток мировых рынков»",
+    description: [""],
+    date: "30 ноября – 3 декабря 2026 г.",
+    img: uzbOne,
+    image: [],
+    sections: [
+      {
+        texts: [
+          {
+            type: "paragraph", text: "Global Petrochemical Group (GPG) приняла участие в международном бизнес-форуме «Новый Узбекистан: перекрёсток мировых рынков» в Ташкенте, где представила свой бренд WINNER международной деловой аудитории. В первый день форума собрались более 3000 участников из почти 80 стран, включая представителей производственного и экспортного секторов Узбекистана. На выставочных стендах, организованных Компанией по развитию торговли, посетители могли познакомиться с продукцией, произведённой в Узбекистане, и встретиться с местными производителями."
+          },
+          {
+            type: "paragraph", text: "GPG была основана в Ташкенте в 2011 году и производит в Узбекистане смазочные материалы, охлаждающие и технические жидкости. Наш ассортимент включает моторные масла для легковых автомобилей, лёгкого коммерческого транспорта и дизельных двигателей, а также трансмиссионные и гидравлические масла, тормозную жидкость, антифриз, жидкости для омывания стёкол и теплоносители. Среди наших брендов — WINNER, который начинался с охлаждающих жидкостей, а затем расширился до моторных масел."
+          },
+          {
+            type: "paragraph", text: "GPG самостоятельно производит тару и эксплуатирует автоматизированные линии розлива для фасовки от 1 до 10 кг, а также специальное оборудование для розлива в бочки и еврокубы (IBC-контейнеры). Контроль качества осуществляется на всех этапах производства. Для дистрибьюторов и оптовых покупателей фасовка является частью решения о закупке. Розничным продавцам и автосервисам могут требоваться небольшие упаковки, а владельцам автопарков и промышленным клиентам — более крупные форматы."
+          },
+        ],
+        images: [uzbOne, uzbTwo, uzbThree, uzbFour, uzbFife],
+      },
+      {
+        texts: [
+          { type: "paragraph", text: "Требования к продукции также различаются от рынка к рынку. Используемые автомобили, местный климат и практика технического обслуживания определяют спрос на определённые классы вязкости, эксплуатационные характеристики и типы охлаждающих жидкостей. Эти детали помогают GPG и потенциальным партнёрам определить, какая продукция и какие форматы фасовки соответствуют потребностям их клиентов." },
+          {
+            type: "paragraph", text: "Форум дал GPG возможность представить свои производственные возможности и изучить перспективы сотрудничества с компаниями, заинтересованными в закупке автомобильных смазочных материалов и технических жидкостей в Узбекистане. Мы приглашаем дистрибьюторов, импортёров, оптовиков и автомобильные торговые сети направлять запросы о нашем каталоге продукции, технических спецификациях, вариантах фасовки и возможностях дистрибуции."
+          },
+          {
+            type: "paragraph", text: "По деловым вопросам обращайтесь к нам по адресу info@gpggroup.uz."
+          }
+        ],
+        images: [],
+      },
+    ],
+  },
+  {
     id: 6,
     category: "Новости",
     world: ["Автомеханика Дубай", "Автомеханика Ташкент", "Автомеханика Франкфурт", "Automechanika Astana"],
@@ -952,6 +997,44 @@ export const newsData = [
 ]
 
 export const newsDataEn = [
+  {
+    id: 11,
+    category: "News",
+    world: [""],
+    title: "GPG Group Participates in the “New Uzbekistan: Crossroads of Global Markets” International Business Forum",
+    description: [""],
+    date: "30 November – 3 December, 2026",
+    img: uzbOne,
+    image: [],
+    sections: [
+      {
+        texts: [
+          {
+            type: "paragraph", text: "Global Petrochemical Group (GPG) took part in the “New Uzbekistan: Crossroads of Global Markets” International Business Forum in Tashkent, where it introduced its WINNER brand to an international business audience. The opening day brought together more than 3,000 participants from nearly 80 countries, including representatives of Uzbekistan’s manufacturing and export sectors. Exhibition stands organised by the Trade Development Company gave visitors an opportunity to discover products made in Uzbekistan and meet local manufacturers."
+          },
+          {
+            type: "paragraph", text: "Founded in Tashkent in 2011, GPG manufactures lubricants, coolants and technical fluids in Uzbekistan. Our product range includes engine oils for passenger cars, light commercial vehicles and diesel engines, as well as transmission oils, hydraulic oils, brake fluid, antifreeze, windscreen washer fluids and heat-transfer fluids. Among our brands is WINNER, which began with coolants and expanded into engine oils."
+          },
+          {
+            type: "paragraph", text: "GPG manufactures its own containers and operates automated filling lines for packs ranging from 1 to 10 kg, with dedicated equipment for filling drums and intermediate bulk containers. We carry out quality checks throughout production. For distributors and wholesale buyers, packaging is part of the purchasing decision. Retailers and workshops may need smaller packs, while fleet operators and industrial customers may require larger formats."
+          },
+        ],
+        images: [uzbOne, uzbTwo, uzbThree, uzbFour, uzbFife],
+      },
+      {
+        texts: [
+          { type: "paragraph", text: "Product requirements also vary from market to market. The vehicles in use, local climate and maintenance practices all shape demand for particular viscosity grades, performance specifications and coolant types. These details help GPG and prospective partners identify which products and packaging formats fit their customers’ needs." },
+          {
+            type: "paragraph", text: "The forum gave GPG an opportunity to share its manufacturing capabilities and explore cooperation with businesses interested in sourcing automotive lubricants and technical fluids from Uzbekistan. We welcome enquiries from distributors, importers, wholesalers and automotive retailers about our product catalogue, technical specifications, packaging options and distribution opportunities."
+          },
+          {
+            type: "paragraph", text: "For business enquiries, contact us at info@gpggroup.uz."
+          }
+        ],
+        images: [],
+      },
+    ],
+  },
   {
     id: 6,
     category: "News",
