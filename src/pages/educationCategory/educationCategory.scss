@@ -1,0 +1,21 @@
+@use '../../styles/base' as *;
+@use '../../styles/eduHero' as *;
+
+@include edu-shell;
+@include edu-breadcrumb;
+@include edu-hero-compact;
+@include edu-grid;
+@include edu-card;
+
+.edu-category__intro {
+    margin: 24px 0 20px;
+    font-size: clamp(18px, 1.8vw, 22px);
+    line-height: 1.4;
+    color: $muted;
+    animation: fadeUp 0.7s 0.4s $ease both;
+
+    @include mobile {
+        margin: 28px 0 28px;
+        font-size: 16px;
+    }
+}

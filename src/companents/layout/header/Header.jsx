@@ -51,6 +51,7 @@ const Header = () => {
     }
   }, [showSearch])
 
+
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (showLanguages && !event.target.closest('.header-nav-logos-lenguage')) {
@@ -152,6 +153,10 @@ const Header = () => {
 
           <li className="header-nav-list">
             <NavLink onClick={() => setHide(false)} className={"header-nav-item-link"} to="/partner">{t("Партнеры")}</NavLink>
+          </li>
+
+          <li className="header-nav-list">
+            <NavLink onClick={() => setHide(false)} className={"header-nav-item-link"} to="/education">{t("Education")}</NavLink>
           </li>
 
           <li className="header-nav-list">

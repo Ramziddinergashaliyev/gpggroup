@@ -16,6 +16,9 @@ import Sanjar from "./pages/sanjar/Sanjar";
 import Igor from "./pages/igor/Igor";
 import NewsSingle from "./pages/newsSingle/NewsSingle";
 import News from "./pages/news/News";
+import EducationHub from "./pages/educationhub/EducationHub";
+import EducationCategory from "./pages/educationCategory/EducationCategory";
+import EducationArticle from "./pages/educationArticle/EducationArticle";
 
 const App = () => {
   return (
@@ -36,6 +39,9 @@ const App = () => {
           <Route path="news-single/:id" element={<NewsSingle />} />
           <Route path="catalog-item" element={<CatalogItem />} />
           <Route path="distrbut" element={<Distrbuter />} />
+          <Route path="education" element={<EducationHub />} />
+          <Route path="education/:categoryId" element={<EducationCategory />} />
+          <Route path="education/:categoryId/:articleId" element={<EducationArticle />} />
         </Route>
       </Routes>
       <ToastContainer />

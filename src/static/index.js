@@ -153,6 +153,12 @@ import uzbThree from "../assets/uzb/three.webp"
 import uzbFour from "../assets/uzb/four.webp"
 import uzbFife from "../assets/uzb/fife.webp"
 
+//Education
+import eduOne from "../assets/education/one.webp"
+import eduTwo from "../assets/education/two.webp"
+import eduThree from "../assets/education/three.webp"
+import eduFour from "../assets/education/four.webp"
+
 export const CATALOG = [
   {
     id: 1,
@@ -1366,3 +1372,332 @@ export const newsDataEn = [
     ]
   }
 ]
+
+const products = [
+  ['ATLANT SYNERGY', '5W-30', 'API SN/CF', '/singleProduct/62'],
+  ['ATLANT SYNERGY', '5W-40', 'API SN/CF', '/singleProduct/63'],
+  ['ATLANT HILUX', '15W-50', 'API SJ/CF', '/singleProduct/66'],
+  ['ATLANT ULTIMATE', '20W-50', 'API SJ/CF', '/singleProduct/64'],
+  ['ATLANT POWERFUL', '10W-40', 'API SG/CD', '/singleProduct/71'],
+  ['ATLANT SYNERGY', '0W-20', 'API SN/CF', '/singleProduct/60'],
+  ['ATLANT ULTIMATE', '20W-50', 'API SG/CD', '/singleProduct/65'],
+  ['ATLANT HILUX', '15W-40', 'API SJ/CF', '/singleProduct/67'],
+  ['ATLANT POWERFUL', '10W-40', 'API SJ/CF', '/singleProduct/69'],
+  ['ATLANT HILUX', '15W-40', 'API SG/CD', '/singleProduct/70'],
+  ['ATLANT SYNERGY', '5W-20', 'API SN/CF', '/singleProduct/61'],
+  ['ATLANT POWERFUL', '10W-40', 'API SL/CF', '/singleProduct/68'],
+  ['WINNER Exsyn', '0W-20', 'API SP', '/singleProduct/88'],
+  ['WINNER Molygreen', '0W-20', 'API SP', '/singleProduct/111'],
+  ['WINNER Molygreen', '5W-30', 'API SN/CF', '/singleProduct/112'],
+  ['WINNER Supera', '10W-40', 'API SN/CF', '/singleProduct/94'],
+  ['WINNER Primula', '5W-30', 'API SN/CF', '/singleProduct/89'],
+  ['WINNER Ultimate', '20W-50', 'API SG/CD', '/singleProduct/98'],
+  ['WINNER Primula', '5W-40', 'API SN/CF', '/singleProduct/92'],
+  ['WINNER Dynamic', '10W-40', 'API SL/CF', '/singleProduct/95'],
+  ['WINNER Extra', '15W-40', 'API SL/CF', '/singleProduct/96'],
+]
+
+const rows = products.map(([name, grade, spec, to]) => [
+  { text: name, to },
+  grade,
+  spec,
+])
+
+const CATALOGUE_PDF =
+  ''
+
+export const educationDataEN = {
+  heroTitle: 'Valesco Education & Knowledge Hub',
+  hero: eduOne,
+  heading: 'Everything a car owner should know',
+  intro: 'Click through these categories for clear, trustworthy and practical information about Valesco.',
+  categories: [
+    {
+      id: 'know-your-oil',
+      crumb: 'Know Your Oil',
+      title: "Motor Oil FAQ's & Viscosity Guide",
+      text: "FAQ's, viscosities & engine oil guide",
+      image: eduTwo,
+      hero: eduThree,
+      heroTitle: 'Know Your Oil with Our Engine Oil Guide',
+      intro: 'Read our engine oil guide and get facts on motor oil. Our information will help you get to know your car better and keep it performing at its best.',
+      articles: [
+        {
+          id: '0w-motor-oil-and-viscosity-faqs',
+          title: 'GPG Motor Oil and Viscosity Guide',
+          text: 'Understanding oil grades and choosing the right oil for your engine',
+          image: eduFour,
+          content: [
+            'The right motor oil starts with the requirements for your exact engine. Check the SAE viscosity grade, the required performance specification and any vehicle manufacturer approval listed in the handbook. This GPG guide explains how to read an oil label and compare 25 WINNER and ATLANT engine oils in our catalogue.',
+          ],
+          sections: [
+            {
+              title: 'Understanding motor oil',
+              faqs: [
+                {
+                  question: 'What does engine oil do?',
+                  answer: 'Engine oil forms a film between moving parts to reduce friction and wear. It carries heat away from lubricated surfaces and helps control deposits.',
+                },
+                {
+                  question: 'What does viscosity mean?',
+                  answer: 'Viscosity is resistance to flow. Oil thickens as it cools and thins as it heats up. The specified grade helps it circulate at start-up and maintain a protective film during operation',
+                },
+                {
+                  question: 'What do 0W-20 and 5W-30 mean?',
+                  answer: 'In 0W-20, the 0W describes the oil’s low-temperature cranking and pumping classification. W stands for winter. The 20 describes its high-temperature viscosity grade. In 5W-30, both classifications differ. The numbers are based on laboratory tests and do not give outside-temperature limits. ',
+                },
+                {
+                  question: 'What is a multigrade oil?',
+                  answer: 'An oil such as 5W-30 meets both a winter classification and a high-temperature grade. A monograde oil such as SAE 30 carries one grade. Use the grade specified for the engine.',
+                },
+              ],
+            },
+            {
+              title: 'Understanding 0W oils',
+              faqs: [
+                {
+                  question: 'Can I use 0W-20 all year?',
+                  answer: 'Yes, when the manufacturer specifies 0W-20 for your engine and conditions. Check the handbook for any seasonal guidance.',
+                },
+                {
+                  question: 'Does 0W-20 provide enough protection?',
+                  answer: 'A 0W-20 oil can provide the intended protection when the engine is designed for that grade and the oil meets the required performance specifications. Check both requirements on the label or technical data sheet.',
+                },
+                {
+                  question: 'Can I replace 5W-30 with 0W-20?',
+                  answer: 'Use 0W-20 in place of 5W-30 only when your vehicle manufacturer permits it. This change affects both the cold-temperature classification and the high-temperature viscosity grade.',
+                },
+                {
+                  question: 'Can I use 0W-20 instead of 5W-20?',
+                  answer: 'Both carry a high-temperature grade of 20, with different winter classifications. Check the handbook for permitted alternatives and confirm that the product meets the full performance specification.',
+                },
+                {
+                  question: 'Should an older engine use thicker oil?',
+                  answer: 'Start with the manufacturer’s permitted grades. If oil consumption increases or you notice a leak, have the cause checked before changing the viscosity.',
+                },
+              ],
+            },
+            {
+              title: 'Comparing the viscosity grades in our range',
+              faqs: [
+                {
+                  question: 'How do 0W-20 and 5W-20 differ?',
+                  answer: 'They share the SAE 20 high-temperature grade. The 0W classification meets cranking and pumping limits at lower test temperatures than 5W. Our catalogue includes both grades. Check which one your handbook permits.',
+                },
+                {
+                  question: 'What is the difference between 5W-30 and 5W-40?',
+                  answer: 'Both are 5W oils. SAE 40 has a higher viscosity range at operating temperature than SAE 30. GPG lists both grades under WINNER and ATLANT. Choose the one specified for your engine.',
+                },
+                {
+                  question: 'Why are there several 10W-40 options?',
+                  answer: 'The oils share an SAE grade but carry different performance categories. For example, WINNER SUPERA is listed as API SN/CF and WINNER DYNAMIC as API SL/CF. Compare the full designation with the handbook.',
+                },
+                {
+                  question: 'When are 15W-40, 15W-50 and 20W-50 appropriate?',
+                  answer: 'Use these grades when your manufacturer specifies or permits them. GPG lists 15W-40 and 20W-50 in both engine-oil sections. Check the application and API category as well as the grade.',
+                },
+                {
+                  question: 'Are oils with the same viscosity interchangeable?',
+                  answer: 'Check all the listed requirements before substituting one oil for another. For example, GPG lists ATLANT 20W-50 in API SJ and API SG versions, and WINNER ULTIMATE 20W-50 with API SG/CD.',
+                },
+              ],
+            },
+            {
+              title: 'Choosing and maintaining your oil',
+              faqs: [
+                {
+                  question: 'How do SAE grades and API categories differ?',
+                  answer: 'SAE classifies viscosity. API categories describe engine-oil performance. Your vehicle may also require a specific manufacturer approval or an ACEA or ILSAC classification. Verify any required approval in current product documentation',
+                },
+                {
+                  question: 'Are all synthetic oils interchangeable?',
+                  answer: 'Synthetic oils can have different viscosities, additive systems and performance specifications. Check the requirements for your exact engine, including any oil specification for its exhaust aftertreatment system.',
+                },
+                {
+                  question: 'Which oil should I use for topping up?',
+                  answer: 'Use the same product where practical, or an oil that meets the handbook’s requirements. Follow the vehicle’s procedure, add small amounts and recheck the level. Keep it within the indicated range.',
+                },
+                {
+                  question: 'Can I delay an oil change if I drive very little?',
+                  answer: 'Follow the manufacturer’s time and distance limits or oil-life monitor. Frequent short trips or other demanding conditions may call for the vehicle’s severe-service schedule',
+                },
+                {
+                  question: 'What should I do if the oil-pressure warning comes on?',
+                  answer: 'If the oil-pressure warning stays on while the engine is running, pull over safely, switch off the engine and follow the vehicle handbook before restarting',
+                },
+              ],
+            },
+            {
+              title: 'Passenger-car and light-commercial engine oils',
+              table: {
+                intro: 'Our public catalogue lists 21 passenger-car and light-commercial engine oils across eight SAE viscosity grades. There are 12 ATLANT listings and nine WINNER listings. Each product name in the table opens its catalogue page',
+                linkLabel: 'View the Valesco catalogue',
+                linkTo: CATALOGUE_PDF,
+                columns: ['GPG product line', 'SAE grade', 'Catalogue designation'],
+                rows,
+                note: 'Use the table to shortlist products. Then confirm the current label and technical data sheet against your handbook, including any required manufacturer approval. The catalogue designations describe the published entries.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+
+export const educationData = {
+  heroTitle: 'Образовательный центр и база знаний GPG',
+  hero: eduOne,
+  heading: 'Всё, что должен знать владелец автомобиля',
+  intro: 'Выбирайте категории, чтобы получить понятную, достоверную и практичную информацию о GPG.',
+  categories: [
+    {
+      id: 'know-your-oil',
+      crumb: 'Всё о масле',
+      title: 'Вопросы о моторном масле и гид по вязкости',
+      text: 'Вопросы и ответы, классы вязкости и гид по моторным маслам',
+      image: eduTwo,
+      hero: eduThree,
+      heroTitle: 'Узнайте всё о масле с нашим гидом по моторным маслам',
+      intro: 'Прочитайте наш гид и узнайте факты о моторном масле. Эта информация поможет вам лучше понимать свой автомобиль и поддерживать его в наилучшем рабочем состоянии.',
+      articles: [
+        {
+          id: '0w-motor-oil-and-viscosity-faqs',
+          title: 'Гид GPG по моторным маслам и вязкости',
+          text: 'Как разобраться в классах масел и выбрать подходящее для вашего двигателя',
+          image: eduFour,
+          content: [
+            'Выбор подходящего моторного масла начинается с требований именно вашего двигателя. Проверьте класс вязкости по SAE, требуемую эксплуатационную спецификацию и допуски производителя автомобиля, указанные в руководстве по эксплуатации. Этот гид GPG объясняет, как читать этикетку масла, и помогает сравнить 25 моторных масел WINNER и ATLANT из нашего каталога.',
+          ],
+          sections: [
+            {
+              title: 'Что нужно знать о моторном масле',
+              faqs: [
+                {
+                  question: 'Для чего нужно моторное масло?',
+                  answer: 'Моторное масло образует плёнку между движущимися деталями, уменьшая трение и износ. Оно отводит тепло от смазываемых поверхностей и помогает контролировать образование отложений.',
+                },
+                {
+                  question: 'Что означает вязкость?',
+                  answer: 'Вязкость — это сопротивление жидкости течению. При охлаждении масло густеет, а при нагреве становится более жидким. Масло предписанного класса хорошо циркулирует при пуске и сохраняет защитную плёнку во время работы двигателя.',
+                },
+                {
+                  question: 'Что означают обозначения 0W-20 и 5W-30?',
+                  answer: 'В обозначении 0W-20 часть 0W указывает на низкотемпературный класс масла по проворачиваемости и прокачиваемости. Буква W означает winter (зима). Число 20 обозначает высокотемпературный класс вязкости. У масла 5W-30 отличаются обе характеристики. Эти числа основаны на лабораторных испытаниях и не являются пределами наружной температуры.',
+                },
+                {
+                  question: 'Что такое всесезонное масло?',
+                  answer: 'Такое масло, как 5W-30, соответствует и зимнему, и высокотемпературному классу. Сезонное масло, например SAE 30, имеет только один класс. Используйте класс, предписанный для вашего двигателя.',
+                },
+              ],
+            },
+            {
+              title: 'Что нужно знать о маслах 0W',
+              faqs: [
+                {
+                  question: 'Можно ли использовать 0W-20 круглый год?',
+                  answer: 'Да, если производитель предписывает 0W-20 для вашего двигателя и условий эксплуатации. Проверьте, есть ли в руководстве по эксплуатации сезонные рекомендации.',
+                },
+                {
+                  question: 'Обеспечивает ли 0W-20 достаточную защиту?',
+                  answer: 'Масло 0W-20 может обеспечить необходимую защиту, если двигатель рассчитан на этот класс, а масло соответствует требуемым эксплуатационным спецификациям. Проверьте оба требования на этикетке или в техническом паспорте продукта.',
+                },
+                {
+                  question: 'Можно ли заменить 5W-30 на 0W-20?',
+                  answer: 'Используйте 0W-20 вместо 5W-30, только если это разрешает производитель вашего автомобиля. Такая замена меняет и низкотемпературный, и высокотемпературный класс вязкости.',
+                },
+                {
+                  question: 'Можно ли использовать 0W-20 вместо 5W-20?',
+                  answer: 'У обоих масел высокотемпературный класс 20, но разные зимние классы. Проверьте допустимые альтернативы в руководстве по эксплуатации и убедитесь, что продукт соответствует всей эксплуатационной спецификации.',
+                },
+                {
+                  question: 'Нужно ли в старый двигатель заливать более густое масло?',
+                  answer: 'Начните с классов, допущенных производителем. Если расход масла увеличился или вы заметили утечку, выясните причину, прежде чем менять вязкость.',
+                },
+              ],
+            },
+            {
+              title: 'Сравнение классов вязкости в нашем ассортименте',
+              faqs: [
+                {
+                  question: 'Чем отличаются 0W-20 и 5W-20?',
+                  answer: 'У них одинаковый высокотемпературный класс SAE 20. Класс 0W соответствует требованиям по проворачиваемости и прокачиваемости при более низких температурах испытаний, чем 5W. В нашем каталоге есть оба класса. Проверьте, какой из них допускает ваше руководство по эксплуатации.',
+                },
+                {
+                  question: 'В чём разница между 5W-30 и 5W-40?',
+                  answer: 'Оба масла относятся к зимнему классу 5W. У SAE 40 диапазон вязкости при рабочей температуре выше, чем у SAE 30. GPG представляет оба класса в линейках WINNER и ATLANT. Выбирайте тот, что предписан для вашего двигателя.',
+                },
+                {
+                  question: 'Почему есть несколько вариантов масла 10W-40?',
+                  answer: 'У этих масел один класс SAE, но разные эксплуатационные категории. Например, WINNER SUPERA заявлено как API SN/CF, а WINNER DYNAMIC — как API SL/CF. Сравните полное обозначение с требованиями руководства по эксплуатации.',
+                },
+                {
+                  question: 'Когда подходят 15W-40, 15W-50 и 20W-50?',
+                  answer: 'Используйте эти классы, если производитель их предписывает или допускает. GPG представляет 15W-40 и 20W-50 в обоих разделах моторных масел. Проверяйте не только класс вязкости, но и область применения и категорию API.',
+                },
+                {
+                  question: 'Взаимозаменяемы ли масла с одинаковой вязкостью?',
+                  answer: 'Прежде чем заменять одно масло другим, проверьте все указанные требования. Например, GPG предлагает ATLANT 20W-50 в версиях API SJ и API SG, а WINNER ULTIMATE 20W-50 — с категорией API SG/CD.',
+                },
+              ],
+            },
+            {
+              title: 'Выбор масла и уход за двигателем',
+              faqs: [
+                {
+                  question: 'Чем отличаются классы SAE и категории API?',
+                  answer: 'SAE классифицирует вязкость. Категории API описывают эксплуатационные свойства моторного масла. Вашему автомобилю также может требоваться определённый допуск производителя либо классификация ACEA или ILSAC. Проверьте наличие нужного допуска в актуальной документации на продукт.',
+                },
+                {
+                  question: 'Все ли синтетические масла взаимозаменяемы?',
+                  answer: 'Синтетические масла могут различаться по вязкости, пакету присадок и эксплуатационным спецификациям. Проверьте требования именно для вашего двигателя, включая спецификации масла для системы нейтрализации отработавших газов.',
+                },
+                {
+                  question: 'Какое масло использовать для долива?',
+                  answer: 'По возможности используйте тот же продукт или масло, соответствующее требованиям руководства по эксплуатации. Соблюдайте порядок, предусмотренный для вашего автомобиля: доливайте небольшими порциями и снова проверяйте уровень. Он должен оставаться в пределах отмеченного диапазона.',
+                },
+                {
+                  question: 'Можно ли отложить замену масла, если я мало езжу?',
+                  answer: 'Соблюдайте установленные производителем интервалы по времени и пробегу или следуйте показаниям системы контроля ресурса масла. При частых коротких поездках и других тяжёлых условиях может потребоваться график обслуживания для тяжёлых условий эксплуатации.',
+                },
+                {
+                  question: 'Что делать, если загорелся индикатор давления масла?',
+                  answer: 'Если индикатор давления масла продолжает гореть при работающем двигателе, безопасно остановитесь, заглушите двигатель и перед повторным запуском выполните указания руководства по эксплуатации.',
+                },
+              ],
+            },
+            {
+              title: 'Моторные масла для легковых и лёгких коммерческих автомобилей',
+              table: {
+                intro: 'В нашем открытом каталоге представлено 21 моторное масло для легковых и лёгких коммерческих автомобилей восьми классов вязкости SAE: 12 позиций ATLANT и 9 позиций WINNER. Каждое название продукта в таблице открывает его страницу в каталоге.',
+                linkLabel: 'Открыть каталог GPG',
+                linkTo: CATALOGUE_PDF,
+                columns: ['Линейка GPG', 'Класс SAE', 'Обозначение в каталоге'],
+                rows,
+                note: 'Используйте таблицу для предварительного подбора. Затем сверьте актуальную этикетку и технический паспорт с руководством по эксплуатации, включая требуемые допуски производителя. Обозначения в каталоге соответствуют опубликованным позициям.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+
+export const getCategory = (categoryId) =>
+  educationData.categories.find((c) => c.id === categoryId)
+
+export const getArticle = (categoryId, articleId) => {
+  const category = getCategory(categoryId)
+  const article = category?.articles.find((a) => a.id === articleId)
+  return category && article ? { category, article } : null
+}
+
+export const getCategoryEN = (categoryId) =>
+  educationDataEN.categories.find((c) => c.id === categoryId)
+
+export const getArticleEN = (categoryId, articleId) => {
+  const category = getCategoryEN(categoryId)
+  const article = category?.articles.find((a) => a.id === articleId)
+  return category && article ? { category, article } : null
+}
