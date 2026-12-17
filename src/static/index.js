@@ -1407,10 +1407,10 @@ const CATALOGUE_PDF =
   ''
 
 export const educationDataEN = {
-  heroTitle: 'Valesco Education & Knowledge Hub',
+  heroTitle: 'GPG Education & Knowledge Hub',
   hero: eduOne,
   heading: 'Everything a car owner should know',
-  intro: 'Click through these categories for clear, trustworthy and practical information about Valesco.',
+  intro: 'Click through these categories for clear, trustworthy and practical information about GPG.',
   categories: [
     {
       id: 'know-your-oil',
@@ -1531,7 +1531,7 @@ export const educationDataEN = {
               title: 'Passenger-car and light-commercial engine oils',
               table: {
                 intro: 'Our public catalogue lists 21 passenger-car and light-commercial engine oils across eight SAE viscosity grades. There are 12 ATLANT listings and nine WINNER listings. Each product name in the table opens its catalogue page',
-                linkLabel: 'View the Valesco catalogue',
+                linkLabel: 'View the GPG catalogue',
                 linkTo: CATALOGUE_PDF,
                 columns: ['GPG product line', 'SAE grade', 'Catalogue designation'],
                 rows,
