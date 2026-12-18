@@ -358,7 +358,7 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
             width: 38px;
             height: 38px;
             border-radius: 50%;
-            background: $primary-soft;
+            background: rgba(71, 157, 210, 0.086);
             color: $primary;
             transition: background 0.3s ease, color 0.3s ease,
                 transform 0.35s $ease;
