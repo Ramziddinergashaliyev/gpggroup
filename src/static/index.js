@@ -1407,7 +1407,7 @@ const CATALOGUE_PDF =
   ''
 
 export const educationDataEN = {
-  heroTitle: 'GPG Education & Knowledge Hub',
+  heroTitle: 'GPG Lubricants Knowledge Hub',
   hero: eduOne,
   heading: 'Everything a car owner should know',
   intro: 'Click through these categories for clear, trustworthy and practical information about GPG.',

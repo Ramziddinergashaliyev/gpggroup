@@ -9,8 +9,9 @@
 
 .edu-category__intro {
     margin: 24px 0 20px;
-    font-size: clamp(18px, 1.8vw, 22px);
+    font-size: 18px;
     line-height: 1.4;
+    width: 80%;
     color: $muted;
     animation: fadeUp 0.7s 0.4s $ease both;
 
