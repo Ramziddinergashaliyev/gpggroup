@@ -1,6 +1,6 @@
 $bg: #ffffff;
-$primary: #d6001c;
-$primary-dark: #a80016;
+$primary: rgb(71, 156, 210);
+$primary-dark: rgb(71, 156, 210);
 $primary-soft: #fff1f2;
 $text: #1c1c1c;
 $muted: #6b6b6b;
@@ -74,7 +74,6 @@ $ease: cubic-bezier(0.2, 0.7, 0.2, 1);
         color: $text;
         min-height: 100vh;
         padding: 16px 0 90px;
-        font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     }
 
     .edu-container {

@@ -78,7 +78,7 @@
         font-size: clamp(20px, 2.3vw, 32px);
         font-weight: 700;
         line-height: 1.25;
-        background: $primary-soft;
+        background: rgba(71, 157, 210, 0.086);
         border-radius: 22px;
         animation: fadeUp 0.7s 0.45s $ease both;
 
@@ -184,7 +184,7 @@
         }
 
         &:hover {
-            background: $primary-soft;
+            background: rgba(102, 162, 199, 0.193);
         }
     }
 
