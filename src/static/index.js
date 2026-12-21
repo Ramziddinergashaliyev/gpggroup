@@ -1546,7 +1546,7 @@ export const educationDataEN = {
 }
 
 export const educationData = {
-  heroTitle: 'Образовательный центр и база знаний GPG',
+  heroTitle: 'База знаний GPG Lubricants',
   hero: eduOne,
   heading: 'Всё, что должен знать владелец автомобиля',
   intro: 'Выбирайте категории, чтобы получить понятную, достоверную и практичную информацию о GPG.',
